@@ -39,6 +39,15 @@ build/Release
 
 # Dependency directories
 node_modules/
+.bin/
+.gocache/
+gen/
+dist/
+shared-domain-package/gen/
+shared-domain-package/.bin/
+shared-domain-package/.gocache/
+demo-hono/node_modules/
+demo-hono/dist/
 jspm_packages/
 
 # Snowpack dependency directory (https://snowpack.dev/)
